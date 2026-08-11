@@ -1,7 +1,10 @@
 import os
 
+from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
 from langchain_core.prompts import PromptTemplate
+
+load_dotenv()
 
 llm = ChatOpenAI(
     model="openai/gpt-4o-mini",  # cualquier modelo de https://openrouter.ai/models

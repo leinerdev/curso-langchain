@@ -1,10 +1,13 @@
 import os
 
+from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
 from langchain_core.messages import AIMessage, HumanMessage, SystemMessage
 from langchain_core.prompts import PromptTemplate
 
 import streamlit as st
+
+load_dotenv()
 
 # Configurar la pagina de la app
 st.set_page_config(page_title="Chatbot Básico", page_icon="🇨🤖")

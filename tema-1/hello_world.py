@@ -1,6 +1,9 @@
 import os
 
+from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
+
+load_dotenv()
 
 llm = ChatOpenAI(
     model="openai/gpt-4o-mini",  # cualquier modelo de https://openrouter.ai/models
